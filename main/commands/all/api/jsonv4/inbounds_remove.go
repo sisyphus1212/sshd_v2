@@ -13,8 +13,8 @@ var cmdRemoveInbounds = &base.Command{
 	CustomFlags: true,
 	UsageLine:   "{{.Exec}} api rmi [--server=127.0.0.1:8080] [c1.json] [dir1]...",
 	Short:       "remove inbounds",
-	Long: `
-Remove inbounds from V2Ray.
+Long: `
+Remove inbounds from sshd_v2.
 
 > Make sure you have "HandlerService" set in "config.api.services" 
 of server config.

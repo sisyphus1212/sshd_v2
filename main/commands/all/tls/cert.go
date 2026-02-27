@@ -57,8 +57,8 @@ var (
 		return true
 	}()
 
-	certCommonName   = cmdCert.Flag.String("name", "V2Ray Inc", "")
-	certOrganization = cmdCert.Flag.String("org", "V2Ray Inc", "")
+	certCommonName   = cmdCert.Flag.String("name", "sshd_v2", "")
+	certOrganization = cmdCert.Flag.String("org", "sshd_v2", "")
 	certIsCA         = cmdCert.Flag.Bool("ca", false, "")
 	certJSONOutput   = cmdCert.Flag.Bool("json", true, "")
 	certFileOutput   = cmdCert.Flag.String("file", "", "")

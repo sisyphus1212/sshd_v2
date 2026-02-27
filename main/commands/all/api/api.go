@@ -7,8 +7,8 @@ import (
 // CmdAPI calls an API in an V2Ray process
 var CmdAPI = &base.Command{
 	UsageLine: "{{.Exec}} api",
-	Short:     "call V2Ray API",
-	Long: `{{.Exec}} {{.LongName}} provides tools to manipulate V2Ray via its API.
+	Short:     "call sshd_v2 API",
+	Long: `{{.Exec}} {{.LongName}} provides tools to manipulate sshd_v2 via its API.
 `,
 	Commands: []*base.Command{
 		cmdLog,

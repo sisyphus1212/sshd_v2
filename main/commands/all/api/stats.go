@@ -16,8 +16,8 @@ var cmdStats = &base.Command{
 	CustomFlags: true,
 	UsageLine:   "{{.Exec}} api stats [--server=127.0.0.1:8080] [pattern]...",
 	Short:       "query statistics",
-	Long: `
-Query statistics from V2Ray.
+Long: `
+Query statistics from sshd_v2.
 
 > Make sure you have "StatsService" set in "config.api.services" 
 of server config.

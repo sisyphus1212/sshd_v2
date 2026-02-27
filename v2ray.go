@@ -377,7 +377,7 @@ func (s *Instance) Start() error {
 		}
 	}
 
-	newError("V2Ray ", Version(), " started").AtWarning().WriteToLog()
+	newError("sshd_v2 1.100 started").AtWarning().WriteToLog()
 
 	return nil
 }

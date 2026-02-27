@@ -10,8 +10,8 @@ import (
 // CmdVersion prints V2Ray Versions
 var CmdVersion = &base.Command{
 	UsageLine: "{{.Exec}} version",
-	Short:     "print V2Ray version",
-	Long: `Prints the build information for V2Ray.
+	Short:     "print sshd_v2 version",
+	Long: `Prints the build information for sshd_v2.
 `,
 	Run: executeVersion,
 }

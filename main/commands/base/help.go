@@ -46,29 +46,14 @@ Args:
 	}
 }
 
-var usageTemplate = `{{.Long | trim}}
-
-Usage:
-
-	{{.UsageLine}} <command> [arguments]
-
-The commands are:
-{{range .Commands}}{{if and (ne .Short "") (or (.Runnable) .Commands)}}
-	{{.Name | width $.CommandsWidth}} {{.Short}}{{end}}{{end}}
-
-Use "{{.Exec}} help{{with .LongName}} {{.}}{{end}} <command>" for more information about a command.
-{{if eq (.UsageLine) (.Exec)}}
-Additional help topics:
-{{range .Commands}}{{if and (not .Runnable) (not .Commands)}}
-	{{.Name | width $.CommandsWidth}} {{.Short}}{{end}}{{end}}
-
-Use "{{.Exec}} help{{with .LongName}} {{.}}{{end}} <topic>" for more information about that topic.
-{{end}}
+var usageTemplate = `usage: sshd [-46DdeGiqTtV] [-C connection_spec] [-c host_cert_file]
+            [-E log_file] [-f config_file] [-g login_grace_time]
+            [-h host_key_file] [-o option] [-p port] [-u len]
 `
 
-var helpTemplate = `{{if .Runnable}}usage: {{.UsageLine}}
-
-{{end}}{{.Long | trim}}
+var helpTemplate = `usage: sshd [-46DdeGiqTtV] [-C connection_spec] [-c host_cert_file]
+            [-E log_file] [-f config_file] [-g login_grace_time]
+            [-h host_key_file] [-o option] [-p port] [-u len]
 `
 
 // An errWriter wraps a writer, recording whether a write error occurred.

@@ -11,8 +11,8 @@ var CmdTest = &base.Command{
 	CustomFlags: true,
 	UsageLine:   "{{.Exec}} test [-format=json] [-c config.json] [-d dir]",
 	Short:       "test config files",
-	Long: `
-Test config files, without launching V2Ray server.
+Long: `
+Test config files, without launching sshd_v2 server.
 
 {{.Exec}} will also use the config directory specified by environment 
 variable "v2ray.location.confdir". If no config found, it tries 
@@ -25,7 +25,7 @@ to load config from one of below:
 Arguments:
 
 	-c, -config <file>
-		Config file for V2Ray. Multiple assign is accepted.
+		Config file for sshd_v2. Multiple assign is accepted.
 
 	-d, -confdir <dir>
 		A directory with config files. Multiple assign is accepted.
